@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outpost Blackridge | Scavenge. Survive. Profit.</title>
+<link rel="canonical" href="https://akujigames-sketch.github.io/outpost-blackridge/">
+<meta name="description" content="A brutal extraction shooter set in a collapsing space frontier. Fly your own salvage tug, board derelict freighters and get out with whatever you can carry.">
+<meta name="theme-color" content="#070706">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Outpost Blackridge">
+<meta property="og:description" content="A brutal extraction shooter set in a collapsing space frontier. Gear up, drop in, and fight to get out.">
+<meta property="og:url" content="https://akujigames-sketch.github.io/outpost-blackridge/">
+<meta property="og:image" content="https://akujigames-sketch.github.io/outpost-blackridge/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:wdth,wght@75..100,400..700&display=swap">
+<link rel="preload" as="image" href="img/hero-back.webp" media="(min-width: 1000px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/hero-back-s.webp" media="(max-width: 999px)" fetchpriority="high">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-out" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" d="M11 5H4v15h15v-7M14 4h6v6M20 4 10.5 13.500"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path fill="currentColor" d="M1 3h3.600l.9 3H22l-2.600 9H8.200L5 5H1zM9 17.500a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm9 0a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.200" d="M3 12h17M13.500 5.500 20 12l-6.500 6.500"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.600" d="m5 9 7 7 7-7"/></symbol>
+  <symbol id="i-tick" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3.400" d="m3.500 12.500 5.500 6L20.500 5"/></symbol>
+  <symbol id="i-date" viewBox="0 0 24 24"><path fill="currentColor" d="M6 1h3v3h6V1h3v3h4v18H2V4h4zM4.500 9v10.500h15V9zM7 11h2.500v2.500H7zm3.750 0h2.500v2.500h-2.500zm3.750 0H17v2.500h-2.500zM7 15h2.500v2.500H7zm3.750 0h2.500v2.500h-2.500z"/></symbol>
+  <symbol id="i-crew" viewBox="0 0 24 24"><path fill="currentColor" d="M9.500 4h5L16 5.500V9l-1.500 2h-5L8 9V5.500zM6 14l2-2h8l2 2v7H6zM2.500 7h3L6.500 8v2.500l-1 1.500h-3L1.500 10.500V8zM0 14.500 1.500 13h3.200L4.500 14v5H0zM18.500 7h3l1 1v2.500l-1 1.500h-3l-1-1.500V8zM24 14.500 22.500 13h-3.200l.2 1v5H24z"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M4 7h6l3 3h10v5h-2.500v2.500H17V15h-4l-3 3H4l-3-3v-5zm1.200 3L4 11.200v2.600L5.200 15h2.600L9 13.800v-2.600L7.800 10z"/></symbol>
+  <symbol id="i-discord" viewBox="0 0 24 24"><path fill="currentColor" d="M20.317 4.370a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.445.865-.608 1.250-1.845-.276-3.680-.276-5.487 0-.164-.393-.406-.874-.618-1.250a.077.077 0 0 0-.079-.037 19.736 19.736 0 0 0-4.885 1.515.070.070 0 0 0-.032.028C.533 9.046-.319 13.580.099 18.058a.082.082 0 0 0 .031.056c2.053 1.508 4.041 2.423 5.993 3.029a.078.078 0 0 0 .084-.028c.462-.630.873-1.295 1.226-1.994a.076.076 0 0 0-.042-.106c-.653-.248-1.274-.550-1.872-.892a.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.011c3.928 1.793 8.180 1.793 12.061 0a.074.074 0 0 1 .079.010c.120.099.246.198.373.292a.077.077 0 0 1-.007.128 12.299 12.299 0 0 1-1.873.891.077.077 0 0 0-.041.107c.360.698.772 1.363 1.225 1.993a.076.076 0 0 0 .084.029c1.961-.607 3.950-1.522 6.002-3.029a.077.077 0 0 0 .031-.055c.500-5.177-.838-9.674-3.549-13.660a.061.061 0 0 0-.031-.029zM8.020 15.331c-1.183 0-2.157-1.086-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.211 0 2.176 1.095 2.157 2.419 0 1.333-.956 2.419-2.157 2.419zm7.975 0c-1.183 0-2.157-1.086-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.211 0 2.176 1.095 2.157 2.419 0 1.333-.946 2.419-2.157 2.419z"/></symbol>
+  <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.070 0 12 0 12s0 3.930.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.930 24 12 24 12s0-3.930-.502-5.814zM9.545 15.568V8.432L15.818 12z"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M18.901 1.153h3.680l-8.040 9.190L24 22.846h-7.406l-5.800-7.584-6.638 7.584H.474l8.600-9.830L0 1.154h7.594l5.243 6.932zM17.610 20.644h2.039L6.486 3.240H4.298z"/></symbol>
+</svg>
+
+<header class="top" data-top>
+  <div class="top-in">
+    <a class="brand" href="#top" aria-label="Outpost Blackridge, back to the top">
+      <img src="img/wordmark-small.svg" alt="" width="576" height="100">
+      <span class="ridge" aria-hidden="true"><i>B</i><i>L</i><i>A</i><i>C</i><i>K</i><i>R</i><i>I</i><i>D</i><i>G</i><i>E</i></span>
+    </a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav"><span class="burger-bars" aria-hidden="true"></span>Menu</button>
+    <div class="top-nav" id="nav">
+      <nav aria-label="Main">
+        <div class="drop">
+          <button type="button" aria-expanded="false" aria-controls="m-game">Game info <svg aria-hidden="true"><use href="#i-down"/></svg></button>
+          <ul id="m-game">
+            <li><a href="#raid">How a raid works</a></li>
+            <li><a href="#ships">The Combine and the ships</a></li>
+            <li><a href="#home">Home port</a></li>
+            <li><a href="#deluxe">Deluxe Edition</a></li>
+            <li><a href="#graphics">Graphics, Low to Ultra</a></li>
+            <li><a href="#questions">Questions</a></li>
+          </ul>
+        </div>
+        <a href="#preorder">Preorder</a>
+        <a href="#news">News</a>
+        <div class="drop">
+          <button type="button" aria-expanded="false" aria-controls="m-crew">Community <svg aria-hidden="true"><use href="#i-down"/></svg></button>
+          <ul id="m-crew">
+            <li><button type="button" data-open="discord">Discord</button></li>
+            <li><button type="button" data-open="youtube">YouTube</button></li>
+            <li><button type="button" data-open="x">X</button></li>
+            <li><button type="button" data-open="early">Request early access</button></li>
+          </ul>
+        </div>
+      </nav>
+      <div class="top-side">
+        <button type="button" class="icon" data-open="discord" aria-label="Discord"><svg aria-hidden="true"><use href="#i-discord"/></svg></button>
+        <button type="button" class="icon" data-open="youtube" aria-label="YouTube"><svg aria-hidden="true"><use href="#i-youtube"/></svg></button>
+        <button type="button" class="icon" data-open="x" aria-label="X"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+        <button type="button" class="account" data-open="account">Account</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top" aria-label="Outpost Blackridge">
+  <div class="zone">
+    <div class="scene" data-scene aria-hidden="true">
+      <div class="art">
+        <picture><source media="(max-width: 999px)" srcset="img/hero-back-s.webp"><img class="back" src="img/hero-back.webp" alt="" width="2400" height="1350"></picture>
+        <canvas data-dust></canvas>
+        <picture><source media="(max-width: 999px)" srcset="img/hero-crew-s.webp"><img class="crew" src="img/hero-crew.webp" alt="" width="2400" height="1350"></picture>
+      </div>
+    </div>
+    <div class="pitch">
+      <p class="motto">Scavenge. Survive. Profit.</p>
+      <h1>
+        <img src="img/wordmark.svg" alt="Outpost" width="576" height="100">
+        <span class="sr"> Blackridge</span>
+        <span class="ridge" aria-hidden="true"><i>B</i><i>L</i><i>A</i><i>C</i><i>K</i><i>R</i><i>I</i><i>D</i><i>G</i><i>E</i></span>
+      </h1>
+      <p class="lede">A brutal extraction shooter set in a collapsing space frontier. Gear up, drop in, and fight to get out — with whatever you can carry.</p>
+      <div class="acts">
+        <button type="button" class="btn gold" data-open="early"><svg aria-hidden="true"><use href="#i-out"/></svg>Request early access</button>
+        <a class="btn line" href="#preorder"><svg aria-hidden="true"><use href="#i-cart"/></svg>Preorder now</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="offers" id="preorder">
+    <h2 class="ruled"><span>Preorder options</span><span class="shut" data-closed="standard">Not open yet</span></h2>
+    <div class="offers-in">
+      <article class="card">
+        <img src="img/card-standard.webp" alt="Design mockup: salvage worker in a worn burnt orange pressure suit" width="760" height="950">
+        <div class="card-text">
+          <h3>Standard Edition</h3>
+          <p class="card-sub">The full experience at launch</p>
+          <ul class="ticks">
+            <li><svg aria-hidden="true"><use href="#i-tick"/></svg>Base Game</li>
+            <li><svg aria-hidden="true"><use href="#i-tick"/></svg>Exclusive In-Game Title</li>
+            <li><svg aria-hidden="true"><use href="#i-tick"/></svg>Digital Soundtrack</li>
+          </ul>
+          <div class="buy">
+            <p class="price">$49.99 <small>AUD</small></p>
+            <button type="button" class="btn gold small" data-open="standard" aria-label="Preorder now, Standard Edition">Preorder now <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+      </article>
+      <article class="card deluxe">
+        <img src="img/card-deluxe.webp" alt="Design mockup: the suit and carbine in chipped, soot-stained gold plating" width="760" height="950">
+        <div class="card-text">
+          <h3>Deluxe Edition</h3>
+          <p class="card-sub">New looks. A bigger bag.</p>
+          <ul class="ticks">
+            <li><svg aria-hidden="true"><use href="#i-tick"/></svg>Base Game</li>
+            <li><svg aria-hidden="true"><use href="#i-tick"/></svg>Exclusive In-Game Title</li>
+            <li><svg aria-hidden="true"><use href="#i-tick"/></svg>Digital Soundtrack</li>
+            <li><svg aria-hidden="true"><use href="#i-tick"/></svg><span><a href="#deluxe">Deluxe Cosmetic Pack</a>, 3 skins</span></li>
+            <li><svg aria-hidden="true"><use href="#i-tick"/></svg><span><a href="#bag">Extra bag space</a>, permanent</span></li>
+          </ul>
+          <div class="buy">
+            <p class="price">$69.99 <small>AUD</small></p>
+            <button type="button" class="btn gold small" data-open="deluxe" aria-label="Preorder now, Deluxe Edition">Preorder now <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+      </article>
+      <ul class="side">
+        <li><a href="#news"><svg aria-hidden="true"><use href="#i-date"/></svg><span><b class="lit">Coming soon</b>Be among the first to drop in.</span></a></li>
+        <li><button type="button" data-open="discord"><svg aria-hidden="true"><use href="#i-crew"/></svg><span><b>Join the community</b>Get the latest updates.</span></button></li>
+        <li><button type="button" data-open="early"><svg aria-hidden="true"><use href="#i-key"/></svg><span><b>Request early access</b>Help shape the future.</span></button></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="raid" id="raid" aria-labelledby="raid-h">
+  <div class="raid-head wrap">
+    <h2 id="raid-h">One raid, start to finish</h2>
+    <p>You leave with your own ship and your own gear. You come home with more, or with nothing. Every picture here was captured in the game.</p>
+  </div>
+  <ol class="legs" data-legs>
+    <li id="leg-1">
+      <img src="img/raid-fly.webp" loading="lazy" alt="In game: the orange tug T-07 from behind, both engines burning, a banded planet to the left" width="1920" height="896">
+      <div class="leg-text"><h3>Fly out</h3><p>You start aboard your own tug, a few kilometres from a derelict. It has real weight. Switch the flight computer off and it drifts wherever you last pushed it, past loose freight, rocks and the debt collectors’ cutter.</p></div>
+    </li>
+    <li id="leg-2">
+      <img src="img/raid-dock.webp" loading="lazy" alt="In game: the tug closes in on collar 04 of a broken container hauler, with distance and closing speed on screen" width="1920" height="1080">
+      <div class="leg-text"><h3>Dock</h3><p>Line up with the lights on the collar and come in slowly. The clamps close behind you, and they have no power to open again. From here the only way out is through.</p></div>
+    </li>
+    <li id="leg-3">
+      <img src="img/raid-board.webp" loading="lazy" alt="In game: a collector in a bone coloured suit aims his rifle down a storage hall full of crates" width="1920" height="853">
+      <div class="leg-text"><h3>Board</h3><p>Cycle the airlock and go in. The collectors hold the decks and they shoot first. Open the crates, and take what fits in your bag.</p></div>
+    </li>
+    <li id="leg-4">
+      <img src="img/raid-power.webp" loading="lazy" alt="In game: first person with the carbine in a dark corridor, red light over the door to the control room" width="1920" height="848">
+      <div class="leg-text"><h3>Bring back the power</h3><p>The breaker sits in the control room at the far end. Throw it and the clamps let your ship go. Then walk all the way back.</p></div>
+    </li>
+    <li id="leg-5">
+      <img src="img/raid-run.webp" loading="lazy" alt="In game: the tug holds beside a lane buoy while the screen reads lane drive locking" width="1920" height="1080">
+      <div class="leg-text"><h3>Run for the buoy</h3><p>Reach a lane buoy and stay close to it, out in the open, until the lane drive locks. Then everybody aboard is out with what they carry. Die before that and it is gone.</p></div>
+    </li>
+  </ol>
+</section>
+
+<section class="gear" id="deluxe" aria-labelledby="gear-h" data-gear>
+  <div class="gear-head wrap">
+    <h2 id="gear-h">Three skins, none of them clean</h2>
+    <p>The Deluxe Cosmetic Pack has three suits, and every suit has a carbine with artwork of its own: cut into the metal, burnt in or painted on. All of it is chipped, scratched and black with soot, because nothing out here stays new.</p>
+  </div>
+  <div class="skins wrap" role="group" aria-label="Deluxe skins">
+    <button type="button" class="skin gold" data-skin="gold" aria-pressed="false" aria-labelledby="sk-gold" aria-describedby="sk-gold-t sk-gold-i">
+      <img id="sk-gold-i" src="img/skin-gold.webp" loading="lazy" alt="Design mockup: pressure suit in chipped, soot-stained gold plating, with a ringed planet engraved on the carbine and the shoulder" width="1200" height="1500">
+      <span class="skin-text"><b id="sk-gold">Gold</b> <span id="sk-gold-t">The work suit you already know, plated in gold. A ringed planet is cut into the carbine by hand, with soot in every line.</span></span>
+    </button>
+    <button type="button" class="skin demon" data-skin="demon" aria-pressed="true" aria-labelledby="sk-demon" aria-describedby="sk-demon-t sk-demon-i">
+      <img id="sk-demon-i" src="img/skin-demon.webp" loading="lazy" alt="Design mockup: a horned demon robot with ember eyes and jagged steel teeth, in worn red gold plates, with a glowing demon emblem on the carbine and the shoulder" width="1200" height="1500">
+      <span class="skin-text"><b id="sk-demon">Furnace Demon</b> <span id="sk-demon-t">A horned robot in red gold with ember eyes and hands that are all machine. Its own face is burnt into the carbine and still glows.</span></span>
+    </button>
+    <button type="button" class="skin undertaker" data-skin="undertaker" aria-pressed="false" aria-labelledby="sk-undertaker" aria-describedby="sk-undertaker-t sk-undertaker-i">
+      <img id="sk-undertaker-i" src="img/skin-undertaker.webp" loading="lazy" alt="Design mockup: a hammered skull faceplate under a torn black hood, black silver plates, a reaper painted on the carbine and a worn cross on the shoulder" width="1200" height="1500">
+      <span class="skin-text"><b id="sk-undertaker">Undertaker</b> <span id="sk-undertaker-t">A hammered skull under a torn tarpaulin hood. A reaper drifts along the carbine, and a worn cross marks the shoulder.</span></span>
+    </button>
+  </div>
+  <div class="rack-head wrap">
+    <h3>More than a new colour</h3>
+    <p>A ringed planet is engraved into the gold carbine. The demon is burnt into red steel and still glows. The reaper was painted on by hand, and half of him has rubbed off again.</p>
+  </div>
+  <div class="rack" tabindex="0" role="group" aria-label="The three Deluxe carbines">
+    <img src="img/carbines.webp" loading="lazy" alt="Design mockup: three carbines on a steel rack. Gold with an engraved ringed planet, dark red with a glowing horned emblem, black with a painted reaper and a cross" width="2400" height="697">
+  </div>
+  <div class="hands wrap">
+    <h3>And in your own hands</h3>
+    <div class="switch" role="group" aria-label="Skin shown in the first person picture">
+      <button type="button" data-skin="gold" aria-pressed="false">Gold</button>
+      <button type="button" data-skin="demon" aria-pressed="true">Furnace Demon</button>
+      <button type="button" data-skin="undertaker" aria-pressed="false">Undertaker</button>
+    </div>
+  </div>
+  <div class="wipe" data-wipe>
+    <img src="img/fp-issue.webp" loading="lazy" alt="In game: first person view in the cargo bay, orange forearm guard and plain steel carbine" width="1920" height="999">
+    <img class="over" src="img/fp-demon.webp" loading="lazy" alt="Design mockup: the same view with the Furnace Demon carbine and forearm guard, a glowing horned emblem on both" width="1920" height="999" data-over>
+    <span class="tag left" aria-hidden="true">Standard</span><span class="tag right" aria-hidden="true" data-tag>Furnace Demon, mockup</span>
+    <span class="handle" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M14 2h20l12 12v20L34 46H14L2 34V14z"/><path class="ar" d="m19 16-8 8 8 8M29 16l8 8-8 8"/></svg></span>
+    <input type="range" min="0" max="100" step="0.5" value="42" aria-label="Compare the standard gear with the skin. Lower shows more of the skin.">
+  </div>
+  <div class="bag-row wrap" id="bag">
+    <div class="bag" role="img" aria-label="Mockup of the bag screen: a bag, a breaker’s rig and a gold carbine are equipped. The 60 cells of the standard bag are full, and a second grid adds 20 cells from the Deluxe Edition">
+      <div class="worn">
+        <span class="it"><img src="img/item-bag.webp" alt="" loading="lazy" width="450" height="450"><b>Bag</b></span>
+        <span class="it rare"><img src="img/item-rig.webp" alt="" loading="lazy" width="450" height="450"><b>Breaker’s rig</b><i>74 / 90</i></span>
+        <span class="it rare"><img src="img/item-carbine.webp" alt="" loading="lazy" width="1000" height="400"><b>Gold carbine</b><i>30 / 90</i></span>
+      </div>
+      <div class="strip"><b>Bag</b><span>60 / 60</span></div>
+      <div class="cells">
+          <span class="it rare" style="grid-area:1/1/4/4"><img src="img/item-rig.webp" alt="" loading="lazy" width="450" height="450"><b>Breaker’s rig</b></span>
+          <span class="it" style="grid-area:1/4/4/6"><img src="img/item-vest.webp" alt="" loading="lazy" width="300" height="450"><b>Crew vest</b></span>
+          <span class="it" style="grid-area:1/6/3/8"><img src="img/item-coolant.webp" alt="" loading="lazy" width="300" height="300"><b>Coolant</b></span>
+          <span class="it rare" style="grid-area:1/8/3/10"><img src="img/item-gyroscope.webp" alt="" loading="lazy" width="300" height="300"><b>Gyroscope</b></span>
+          <span class="it" style="grid-area:1/10/3/11"><img src="img/item-cell.webp" alt="" loading="lazy" width="150" height="300"><b>Cell</b></span>
+          <span class="it" style="grid-area:3/6/4/8"><img src="img/item-loom.webp" alt="" loading="lazy" width="300" height="150"><b>Wiring loom</b></span>
+          <span class="it rare" style="grid-area:3/8/4/9"><img src="img/item-core.webp" alt="" loading="lazy" width="150" height="150"><b>Core</b></span>
+          <span class="it" style="grid-area:3/9/4/10"><img src="img/item-circuit.webp" alt="" loading="lazy" width="150" height="150"><b>Circuit</b><i>2</i></span>
+          <span class="it" style="grid-area:3/10/4/11"><img src="img/item-ration.webp" alt="" loading="lazy" width="150" height="150"><b>Ration</b><i>2</i></span>
+          <span class="it rare" style="grid-area:4/1/6/3"><img src="img/item-gyroscope.webp" alt="" loading="lazy" width="300" height="300"><b>Gyroscope</b></span>
+          <span class="it" style="grid-area:4/3/6/4"><img src="img/item-cell.webp" alt="" loading="lazy" width="150" height="300"><b>Cell</b></span>
+          <span class="it" style="grid-area:4/4/6/5"><img src="img/item-cell.webp" alt="" loading="lazy" width="150" height="300"><b>Cell</b></span>
+          <span class="it" style="grid-area:4/5/6/7"><img src="img/item-coolant.webp" alt="" loading="lazy" width="300" height="300"><b>Coolant</b></span>
+          <span class="it" style="grid-area:4/7/5/8"><img src="img/item-fitting.webp" alt="" loading="lazy" width="150" height="150"><b>Fitting</b><i>4</i></span>
+          <span class="it" style="grid-area:4/8/5/9"><img src="img/item-bandage.webp" alt="" loading="lazy" width="150" height="150"><b>Bandage</b><i>2</i></span>
+          <span class="it" style="grid-area:4/9/7/11"><img src="img/item-vest.webp" alt="" loading="lazy" width="300" height="450"><b>Crew vest</b></span>
+          <span class="it" style="grid-area:5/7/6/8"><img src="img/item-rounds.webp" alt="" loading="lazy" width="150" height="150"><b>Rounds</b><i>60</i></span>
+          <span class="it rare" style="grid-area:5/8/6/9"><img src="img/item-core.webp" alt="" loading="lazy" width="150" height="150"><b>Core</b></span>
+          <span class="it" style="grid-area:6/1/7/3"><img src="img/item-loom.webp" alt="" loading="lazy" width="300" height="150"><b>Wiring loom</b></span>
+          <span class="it" style="grid-area:6/3/7/4"><img src="img/item-rounds.webp" alt="" loading="lazy" width="150" height="150"><b>Rounds</b><i>45</i></span>
+          <span class="it" style="grid-area:6/4/7/5"><img src="img/item-fitting.webp" alt="" loading="lazy" width="150" height="150"><b>Fitting</b><i>5</i></span>
+          <span class="it" style="grid-area:6/5/7/6"><img src="img/item-ration.webp" alt="" loading="lazy" width="150" height="150"><b>Ration</b><i>2</i></span>
+          <span class="it" style="grid-area:6/6/7/7"><img src="img/item-circuit.webp" alt="" loading="lazy" width="150" height="150"><b>Circuit</b></span>
+          <span class="it" style="grid-area:6/7/7/8"><img src="img/item-bandage.webp" alt="" loading="lazy" width="150" height="150"><b>Bandage</b><i>4</i></span>
+          <span class="it" style="grid-area:6/8/7/9"><img src="img/item-rounds.webp" alt="" loading="lazy" width="150" height="150"><b>Rounds</b><i>60</i></span>
+      </div>
+      <div class="strip plus"><b>Deluxe, extra space</b><span>10 / 20</span></div>
+      <div class="cells plus">
+          <span class="it rare" style="grid-area:1/1/3/3"><img src="img/item-gyroscope.webp" alt="" loading="lazy" width="300" height="300"><b>Gyroscope</b></span>
+          <span class="it" style="grid-area:1/3/3/4"><img src="img/item-cell.webp" alt="" loading="lazy" width="150" height="300"><b>Cell</b></span>
+          <span class="it rare" style="grid-area:1/4/2/5"><img src="img/item-core.webp" alt="" loading="lazy" width="150" height="150"><b>Core</b></span>
+          <span class="it" style="grid-area:2/4/3/5"><img src="img/item-circuit.webp" alt="" loading="lazy" width="150" height="150"><b>Circuit</b><i>2</i></span>
+          <span class="it" style="grid-area:1/5/2/7"><img src="img/item-loom.webp" alt="" loading="lazy" width="300" height="150"><b>Wiring loom</b></span>
+      </div>
+    </div>
+    <div class="bag-side">
+      <img src="img/locker.webp" loading="lazy" alt="Concept art: an open steel locker with a packed canvas bag, an armoured vest, a helmet, power cells and loose cartridges" width="1200" height="1500">
+      <div class="bag-text">
+        <h3>A bigger bag, for good</h3>
+        <p>The bag decides what comes home. The standard bag has 60 cells, and they fill up fast. Deluxe adds two more rows.</p>
+        <p>The extra space belongs to you, not to the bag you carry. Die in a raid and you lose what was in it, but the next bag is just as big.</p>
+        <p class="note">Mockup and concept art. The items are the ones you find in the game. The extra rows are not in the game yet, and their number can still change.</p>
+      </div>
+    </div>
+  </div>
+  <div class="gear-row wrap">
+    <div class="gear-list">
+      <h3>In the Deluxe Edition</h3>
+      <dl>
+        <div><dt>Three suits</dt><dd>Gold, Furnace Demon and Undertaker, from helmet to shin plates.</dd></div>
+        <div><dt>Three carbines</dt><dd>Engraved gold, red steel with a glowing demon, black steel with a painted reaper. They all shoot like the standard carbine.</dd></div>
+        <div><dt>Extra bag space</dt><dd>20 more cells in every raid, permanently. It is the only thing in Deluxe that changes how you play.</dd></div>
+      </dl>
+      <p class="note">Design mockups. None of this is in the game yet, and it can still change.<span data-closed="deluxe"> Preorders are not open yet.</span></p>
+      <button type="button" class="btn gold" data-open="deluxe">Preorder Deluxe, $69.99 AUD <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+    <img class="line-up" src="img/skins-line.webp" loading="lazy" alt="Design mockup: Undertaker, Furnace Demon and Gold standing side by side from head to boots" width="2000" height="1603">
+  </div>
+</section>
+
+<section class="world" id="ships" aria-labelledby="world-h">
+  <div class="vista">
+    <picture><source media="(max-width: 799px)" srcset="img/arrive-s.webp" width="1200" height="826"><img src="img/arrive.webp" loading="lazy" alt="Concept art: the tug flies towards a colossal rusted station built into an asteroid" width="2400" height="1025"></picture>
+    <div class="vista-text">
+      <h2 id="world-h">The company is gone. The cargo is still there.</h2>
+      <p>The Outer Lanes Combine moved everything out here until it went bankrupt overnight. Haulers, refineries and yards were left in the middle of a shift, holds full. Now crews like yours strip them, and the Combine’s debt collectors want all of it back.</p>
+    </div>
+    <p class="cap">Concept art</p>
+  </div>
+  <div class="ships wrap">
+    <figure class="ship a">
+      <img src="img/ship-t07.webp" loading="lazy" alt="In game: tug T-07 from the front quarter, green and orange armour, gun turret on top" width="1600" height="810">
+      <figcaption><h3>T-07, your tug</h3><p>One of you flies, one takes the turret. The hull has no windows, so you steer by camera screens. When drive, guns or plating take a hit, somebody has to leave the seat and repair the right panel.</p></figcaption>
+    </figure>
+    <figure class="ship b">
+      <img src="img/ship-dc41.webp" loading="lazy" alt="In game: the collectors’ cutter from the front quarter, a long grey and orange hull with four engine pods and a turret" width="1600" height="1066">
+      <figcaption><h3>DC-41, their cutter</h3><p>Cripple it and you can dock, board it and empty its hold before it breaks up. Lose the fight and its crew comes through your airlock instead.</p></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="home" id="home" aria-labelledby="home-h">
+  <div class="home-pic"><img src="img/home-port.webp" loading="lazy" alt="In game: Berth 4 in the home port, a crew member in front of airlock 01, string lights above and the trader’s counter to the right" width="1760" height="974"></div>
+  <div class="home-text">
+    <h2 id="home-h">What you pack is what you can lose</h2>
+    <p>Between raids you are at Berth 4. Anything you leave there is safe. Anything you take along is not.</p>
+    <dl>
+      <div><dt>Stash</dt><dd>Sort what you brought back and pack the bag for the next raid.</dd></div>
+      <div><dt>Marrow, the trader</dt><dd>Buys what you found. Sells ammunition, bandages and armour.</dd></div>
+      <div><dt>Contracts</dt><dd>Take up to three, do them out there, and come back for the pay.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="tiers wrap" id="graphics" aria-labelledby="tiers-h" data-tiers>
+  <div class="tiers-head">
+    <h2 id="tiers-h">Low still looks like the game</h2>
+    <div class="switch" role="group" aria-label="Graphics setting shown in the picture">
+      <button type="button" data-tier="low" aria-pressed="false">Low</button>
+      <button type="button" data-tier="medium" aria-pressed="false">Medium</button>
+      <button type="button" data-tier="high" aria-pressed="false">High</button>
+      <button type="button" data-tier="ultra" aria-pressed="true">Ultra</button>
+    </div>
+  </div>
+  <div class="tiers-pic"><img src="img/tier-ultra.webp" loading="lazy" alt="In game: the cargo bay on Ultra" width="1920" height="864" data-tier-img></div>
+  <p class="note">The same spot in the cargo bay, captured in the game on all four settings.</p>
+</section>
+
+<section class="news wrap" id="news" aria-labelledby="news-h">
+  <h2 id="news-h">News from the yard</h2>
+  <article>
+    <p class="when"><time datetime="2026-12-27">27 December 2026</time></p>
+    <ul>
+      <li><img src="img/news-deck.webp" loading="lazy" alt="In game: the wet, worn cargo bay deck between two red containers" width="1000" height="667"><div><h3>The cargo bay gets a deck worth walking on</h3><p>Dark rolled steel, paint worn thin where freight was dragged, rubber and oil where it was turned, and puddles that catch the work lamps. The containers have chips, runs and rubbed edges to match.</p></div></li>
+      <li><img src="img/news-hands.webp" loading="lazy" alt="In game: both gloved hands change the magazine of the carbine in front of an airlock door" width="1000" height="666"><div><h3>New gloves, new carbine</h3><p>The hands you look at all raid were rebuilt: stitched gloves, a strapped forearm guard, and a carbine with its own selector, bolt and sight.</p></div></li>
+      <li><img src="img/news-tug.webp" loading="lazy" alt="In game: one of the tug’s engines burning, close up, next to the T-07 plate" width="1000" height="667"><div><h3>T-07 has its real hull</h3><p>Swept wings, a turret with a clear field of fire and two engines you can read your throttle from. It finally looks like something that has hauled freight for twenty years.</p></div></li>
+    </ul>
+  </article>
+</section>
+
+<section class="crew-up" id="community" aria-labelledby="crew-h">
+  <picture><source media="(max-width: 799px)" srcset="img/airlock-s.webp" width="1200" height="1025"><img src="img/airlock.webp" loading="lazy" alt="Concept art: four salvage workers in an open airlock, one of them in worn gold plates" width="2400" height="1025"></picture>
+  <div class="crew-text">
+    <h2 id="crew-h">Go alone, or bring three friends</h2>
+    <p>Crews of up to four share one ship, one airlock and one way home.<span data-closed="early"> Early access is not open yet. When it opens, this is the door.</span></p>
+    <div class="acts">
+      <button type="button" class="btn gold" data-open="early"><svg aria-hidden="true"><use href="#i-out"/></svg>Request early access</button>
+      <button type="button" class="btn line" data-open="discord"><svg aria-hidden="true"><use href="#i-discord"/></svg>Join the community</button>
+    </div>
+  </div>
+  <p class="cap">Concept art</p>
+</section>
+
+<section class="ask wrap" id="questions" aria-labelledby="ask-h">
+  <h2 id="ask-h">Questions</h2>
+  <div>
+    <details><summary>When does it come out?</summary><p>There is no date yet. The game is in development. A whole raid, from the home port and back, is playable in our own builds. A date goes in the news here once we can keep it.</p></details>
+    <details><summary>Which platforms?</summary><p>PC with Windows. Nothing else is planned at the moment.</p></details>
+    <details><summary>What kind of PC do I need?</summary><p>We don’t know the minimum yet. There are four graphics settings, and Low is there for older machines. Requirements follow after testing on some.</p></details>
+    <details><summary>Can I play alone?</summary><p>Yes. A raid works with one to four people in a crew. The enemies are the debt collectors, on foot and in their cutter. Several player crews in the same raid are planned but not built.</p></details>
+    <details data-closed="standard"><summary>Can I buy it today?</summary><p>No. Preorders are not open yet, so nothing can be bought or charged here. The prices and what is in each edition are what we plan for launch.</p></details>
+    <details><summary>Does Deluxe make me stronger?</summary><p>In one way. Your bag has more room, so you can bring more home from a raid. Armour and damage work the same in both editions, and the skins are only a look.</p></details>
+    <details><summary>Do I lose my things when I die?</summary><p>You lose what you took on that raid. What is in your stash at home stays yours.</p></details>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#top" aria-label="Outpost Blackridge, back to the top"><img src="img/wordmark-small.svg" alt="" width="576" height="100" loading="lazy"><span class="ridge" aria-hidden="true"><i>B</i><i>L</i><i>A</i><i>C</i><i>K</i><i>R</i><i>I</i><i>D</i><i>G</i><i>E</i></span></a>
+    <p>In development for PC. Captures show unfinished work, and concept art shows where it is going. Prices in Australian dollars. Check the Classification.</p>
+    <p>© 2026 Outpost Blackridge</p>
+  </div>
+</footer>
+
+<dialog class="notice" id="notice" aria-labelledby="notice-h" aria-describedby="notice-p">
+  <form method="dialog">
+    <h2 id="notice-h"></h2>
+    <p id="notice-p"></p>
+    <div class="acts"><button class="btn gold small" value="ok">Got it</button><a class="btn line small" href="#news" data-close>Read the news</a></div>
+  </form>
+</dialog>
+
+<script src="js/site.config.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
