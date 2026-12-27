@@ -22,7 +22,7 @@ Preorder, early access, Discord, YouTube, X and Account show a short "not open y
 - The in-game title and the digital soundtrack don't exist yet either.
 - Put the release date or window in the first answer under "Questions" in `index.html`, and take "Design mockups" out of the Deluxe section once the skins are real.
 - Australia: advertising for a game that isn't classified yet has to say "Check the Classification". It is in the footer. Read the current rules on classification.gov.au before you sell anything.
-- Prices are written in `index.html` and in the notes in `js/site.js`.
+- Prices are written in `index.html` and in the notes in `js/site.js`. They are in US dollars: 49.99 and 69.99 Australian dollars at the Reserve Bank of Australia rate of 24 December 2026 (0.6519) are 32.59 and 45.63, set to 32.99 and 45.99.
 
 ## If the address changes
 

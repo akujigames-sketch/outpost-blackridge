@@ -7,8 +7,8 @@
   /* Buttons that lead outside. Without a link in site.config.js they say so. */
   const links = window.SITE_LINKS || {};
   const notes = {
-    standard: ['Preorders are not open yet', 'The Standard Edition will be $49.99 AUD. The store page is not live, so nothing can be bought or charged here today.'],
-    deluxe: ['Preorders are not open yet', 'The Deluxe Edition will be $69.99 AUD with three suit and carbine skins and a permanently bigger bag. The store page is not live, so nothing can be bought or charged here today.'],
+    standard: ['Preorders are not open yet', 'The Standard Edition will be $32.99 USD. The store page is not live, so nothing can be bought or charged here today.'],
+    deluxe: ['Preorders are not open yet', 'The Deluxe Edition will be $45.99 USD with three suit and carbine skins and a permanently bigger bag. The store page is not live, so nothing can be bought or charged here today.'],
     early: ['Early access is not open yet', 'There is no sign-up list at the moment. When there is one, this button leads to it.'],
     discord: ['The Discord is not open yet', 'This button leads there as soon as it is.'],
     youtube: ['No videos yet', 'The channel is not up. This button leads there as soon as it is.'],
