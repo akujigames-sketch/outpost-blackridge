@@ -154,9 +154,9 @@ h3 { color: var(--bone); font-weight: 600; font-stretch: 84%; line-height: 1.15;
 .buy { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1rem; margin-top: auto; }
 .price { color: var(--bone); font-size: clamp(1.5rem, 1.75vw, 2.2rem); font-weight: 500; font-stretch: 82%; line-height: 1; white-space: nowrap; }
 .price small { font-size: .5em; letter-spacing: .04em; }
-.founding { grid-column: 1 / -1; background: var(--brass); }
+.card.founding { --pic: max(22%, 15rem); grid-column: 1 / -1; grid-template-columns: var(--pic) 1fr; min-height: clamp(18rem, 19vw, 23rem); background: var(--brass); }
 .founding::before { background: linear-gradient(100deg, #1b160d, #0c0a07 62%); }
-.founding > img { object-position: 50% 68%; }
+.card.founding > img { width: calc(var(--pic) - 1px); object-position: 42% 60%; }
 .founding .card-text { justify-content: space-between; }
 .founding h3 { color: var(--brass-hi); }
 .card-top { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: .3rem 1.5rem; margin-bottom: .6rem; }
@@ -182,7 +182,7 @@ h3 { color: var(--bone); font-weight: 600; font-stretch: 84%; line-height: 1.15;
 }
 /* The Founding Crew card sits just below the first view, so the opening screen keeps its size */
 @media (min-width: 1000px) {
-  .hero { --more: clamp(13.6rem, 16.2vw, 22rem); min-height: calc(max(100svh, 40rem) + var(--more)); }
+  .hero { --more: clamp(19.6rem, 20.6vw, 25rem); min-height: calc(max(100svh, 40rem) + var(--more)); }
 }
 
 @media (min-width: 1280px) and (max-width: 1399px) {
@@ -520,6 +520,8 @@ dt { color: var(--bone); font-weight: 600; font-size: 1.12rem; }
   .ruled:has(.shut)::after { flex: 1 0 100%; }
   .card { grid-template-columns: 1fr; }
   .card > img { position: static; width: calc(100% - 2px); height: auto; aspect-ratio: 16 / 11; margin: 1px 1px 0; object-position: 50% 14%; }
+  .card.founding { grid-template-columns: 1fr; }
+  .card.founding > img { width: calc(100% - 2px); aspect-ratio: 1; }
   .card-text { grid-column: 1; padding: 1.1rem 1.25rem 1.25rem; }
   .gear-list .btn { padding-inline: 1rem; font-size: .95rem; }
   .skin, .skin[aria-pressed=true] { aspect-ratio: 2 / 3; }

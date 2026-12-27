@@ -15,5 +15,5 @@ window.SITE_LINKS = {
 // How many copies of a limited edition exist, and how many of them are really sold or reserved.
 // The page shows the rest, for example "11 of 15 available" when 4 are taken.
 window.SITE_STOCK = {
-  founding: { total: 15, taken: 0 }
+  founding: { total: 15, taken: 4 }
 };
