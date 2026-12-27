@@ -444,6 +444,7 @@ dt { color: var(--bone); font-weight: 600; font-size: 1.12rem; }
   .route { display: none; }
   .legs li { padding-bottom: 2.75rem; }
   .legs img { aspect-ratio: 16 / 10; object-fit: cover; object-position: 62% 50%; }
+  #leg-2 img { object-position: 72% 50%; }
   .legs { counter-reset: leg; }
   .leg-text h3::before { counter-increment: leg; content: counter(leg) " "; color: var(--brass); }
   .gear-row { grid-template-columns: 1fr; row-gap: 1.5rem; }
