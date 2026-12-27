@@ -9,6 +9,7 @@
   const notes = {
     standard: ['Preorders are not open yet', 'The Standard Edition will be $32.99 USD. The store page is not live, so nothing can be bought or charged here today.'],
     deluxe: ['Preorders are not open yet', 'The Deluxe Edition will be $45.99 USD with three suit and carbine skins and a permanently bigger bag. The store page is not live, so nothing can be bought or charged here today.'],
+    founding: ['Preorders are not open yet', 'The Founding Crew Edition will be $300 USD and is limited to 15 copies. It has everything from the other editions, a gold AK-47 charm, your name carved into the maps and ships, and an Easter egg you decide on with the developer. The store page is not live, so nothing can be bought or charged here today.'],
     early: ['Early access is not open yet', 'There is no sign-up list at the moment. When there is one, this button leads to it.'],
     discord: ['The Discord is not open yet', 'This button leads there as soon as it is.'],
     youtube: ['No videos yet', 'The channel is not up. This button leads there as soon as it is.'],
@@ -23,10 +24,20 @@
     console.warn(`js/site.config.js: "${links[key]}" is not a web address, so the ${key} buttons stay closed.`);
     return '';
   };
+  /* Limited editions: the numbers are in site.config.js. */
+  const soldOut = new Set();
+  Object.entries(window.SITE_STOCK || {}).forEach(([key, s]) => {
+    const total = Math.floor(Number(s.total)), taken = Math.floor(Number(s.taken));
+    if (!(total > 0) || !(taken >= 0)) { console.warn(`js/site.config.js: the numbers for ${key} are not usable.`); return; }
+    const rest = Math.max(0, total - taken);
+    if (!rest) soldOut.add(key);
+    $$(`[data-stock="${key}"]`).forEach(e => { e.textContent = rest ? `${rest} of ${total} available` : `All ${total} sold`; });
+  });
   const notice = $('#notice');
   let opener = null;
   $$('[data-open]').forEach(b => {
     const key = b.dataset.open;
+    if (soldOut.has(key)) { b.disabled = true; b.textContent = 'Sold out'; b.removeAttribute('aria-label'); return; }
     const href = link(key);
     if (href) {
       const a = document.createElement('a');
