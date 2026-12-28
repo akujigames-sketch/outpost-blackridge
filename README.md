@@ -27,6 +27,10 @@ Preorder, early access, Discord, YouTube, X and Account show a short "not open y
 - Australia: advertising for a game that isn't classified yet has to say "Check the Classification". It is in the footer. Read the current rules on classification.gov.au before you sell anything.
 - Prices are written in `index.html` and in the notes in `js/site.js`. They are in US dollars: 49.99 and 69.99 Australian dollars at the Reserve Bank of Australia rate of 24 December 2026 (0.6519) are 32.59 and 45.63, set to 32.99 and 45.99.
 
+## Screenshots
+
+The pictures under "Straight from the game" are `img/shot-*.webp`, each with a smaller copy ending in `-s`. They are real captures from development builds, only cropped. To add one, copy a line in that list in `index.html`.
+
 ## If the address changes
 
 The full address of the site is written in `index.html` (`og:url` and `og:image`, near the top) and in the link in `404.html`. Change all three if the site moves.

@@ -190,6 +190,31 @@
   addEventListener('resize', reach);
   reach();
 
+  /* Screenshots: large, with the arrow keys. Without this script the link opens the picture itself. */
+  const viewer = $('#viewer'), shots = $$('[data-shot]');
+  let on = 0;
+  function look(i) {
+    on = (i + shots.length) % shots.length;
+    const big = $('img', viewer), small = $('img', shots[on]);
+    big.src = shots[on].href;
+    big.alt = small.alt;
+    $('p', viewer).textContent = `${$('h3', shots[on].parentNode).textContent} (${on + 1} of ${shots.length})`;
+  }
+  shots.forEach((a, i) => a.addEventListener('click', e => {
+    if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    look(i);
+    viewer.showModal();
+  }));
+  $$('[data-step]', viewer).forEach(b => b.addEventListener('click', () => look(on + Number(b.dataset.step))));
+  $('[data-shut]', viewer).addEventListener('click', () => viewer.close());
+  $('img', viewer).addEventListener('click', () => viewer.close());
+  viewer.addEventListener('keydown', e => {
+    const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key];
+    if (d) { e.preventDefault(); look(on + d); }
+  });
+  viewer.addEventListener('close', () => shots[on].focus());
+
   /* Three skins. The big pictures and the switch choose the same thing. */
   const gear = $('[data-gear]'), range = $('input[type=range]', gear);
   const over = $('[data-over]', gear), tag = $('[data-tag]', gear);
