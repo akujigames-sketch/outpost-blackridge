@@ -219,7 +219,7 @@
   const gear = $('[data-gear]'), range = $('input[type=range]', gear);
   const over = $('[data-over]', gear), tag = $('[data-tag]', gear);
   const skins = { gold: 'Gold', demon: 'Furnace Demon', undertaker: 'Undertaker' };
-  const art = { gold: 'an engraved ringed planet', demon: 'a glowing horned emblem', undertaker: 'a worn cross' };
+  const art = { gold: 'in a gold plated glove, an engraved ringed planet', demon: 'in a red machine hand, a glowing horned emblem', undertaker: 'in a black glove, a painted reaper and a worn cross' };
   const picks = $$('[data-skin]', gear);
   const setWipe = v => gear.style.setProperty('--v', v / 100);
   const say = () => range.setAttribute('aria-valuetext', `${Math.round(100 - range.value)} percent ${skins[gear.dataset.on]}`);
@@ -233,7 +233,7 @@
     next.decode().catch(() => {}).then(() => {
       if (gear.dataset.on !== key) return;
       over.src = next.src;
-      over.alt = `Design mockup: the same view with the ${skins[key]} carbine and forearm guard, ${art[key]} on both`;
+      over.alt = `Design mockup: the same view with the ${skins[key]} carbine ${art[key]} on the gun`;
       tag.textContent = `${skins[key]}, mockup`;
     });
   }

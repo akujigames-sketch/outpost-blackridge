@@ -242,7 +242,7 @@ h3 { color: var(--bone); font-weight: 600; font-stretch: 84%; line-height: 1.15;
 .viewer-bar .turn svg { rotate: 180deg; }
 
 /* Three skins, then the same skin in your own hands */
-.gear { --v: .42; --tone: #e39a78; padding-top: clamp(5rem, 11vw, 10rem); }
+.gear { --v: .58; --tone: #e39a78; padding-top: clamp(5rem, 11vw, 10rem); }
 .gear[data-on=gold] { --tone: var(--brass-hi); }
 .gear[data-on=undertaker] { --tone: #c6cad0; }
 .gear-head { display: grid; grid-template-columns: 7fr 5fr; gap: 1rem 4rem; align-items: end; padding-bottom: clamp(2rem, 4vw, 4rem); }
@@ -269,7 +269,7 @@ h3 { color: var(--bone); font-weight: 600; font-stretch: 84%; line-height: 1.15;
 .hands { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1.25rem 3rem; padding-block: clamp(3rem, 6vw, 6rem) 1.75rem; }
 .hands h3 { font-size: clamp(1.6rem, 2.7vw, 2.6rem); font-stretch: 80%; }
 .wipe { --at: calc(24px + (100% - 48px) * var(--v)); position: relative; overflow: hidden; }
-.wipe > img { width: 100%; max-height: 88svh; aspect-ratio: 16 / 8.2; object-fit: cover; object-position: 50% 78%; }
+.wipe > img { width: 100%; max-height: 88svh; aspect-ratio: 16 / 8.2; object-fit: cover; object-position: 50% 60%; }
 .wipe .over { position: absolute; inset: 0; height: 100%; clip-path: inset(0 0 0 var(--at)); }
 .wipe::after { content: ""; position: absolute; inset: auto 0 0; height: 16%; background: linear-gradient(transparent, var(--void)); pointer-events: none; }
 .wipe input { position: absolute; inset: 0; z-index: 3; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; -webkit-appearance: none; appearance: none; }
@@ -501,7 +501,7 @@ dt { color: var(--bone); font-weight: 600; font-size: 1.12rem; }
   .bag-side { order: -1; }
   .bag { max-width: none; }
   .line-up { width: 100%; }
-  .wipe > img { aspect-ratio: 5 / 4; object-position: 62% 60%; }
+  .wipe > img { aspect-ratio: 5 / 4; object-position: 92% 60%; }
   .home { grid-template-columns: 1fr; }
   .home-pic { margin: 0; -webkit-mask: linear-gradient(#000 70%, transparent); mask: linear-gradient(#000 70%, transparent); }
   .home-pic img { min-height: 0; }
